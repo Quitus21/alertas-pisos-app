@@ -1,7 +1,7 @@
 {
-  "codigo": 5,
-  "nombre": "1.4",
-  "novedades": "Ya no se descartan los avisos que dicen casa en vez de piso ni los que llegan sin texto. La app muestra cuál fue el último aviso de un portal.",
-  "apk": "AlertasPisos-1.4.apk",
-  "sha256": "0f75261775a48ca45c9323da4aea65557a5e1b024f5796ee3b4f359d3a0e4840"
+  "codigo": 6,
+  "nombre": "1.5",
+  "novedades": "Además de Todopisos, ahora revisa sola Solvia, Coveria Bierzo e Inmobiliaria Plantío cada 30 minutos, sin instalar nada más.",
+  "apk": "AlertasPisos-1.5.apk",
+  "sha256": "5ac8080c5c6e31acb47e82f6f9c387b6efe22ece1fb9ddda549cfec47ada296a"
 }
