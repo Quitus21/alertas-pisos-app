@@ -1,7 +1,7 @@
 {
-  "codigo": 4,
-  "nombre": "1.3",
-  "novedades": "La app avisa cuando hay una versión nueva y se actualiza desde ella misma.",
-  "apk": "AlertasPisos-1.3.apk",
-  "sha256": "615f789147cf87b6ba3ab9704a1ef72fb0bca2ca36905988659866eb10fc5086"
+  "codigo": 5,
+  "nombre": "1.4",
+  "novedades": "Ya no se descartan los avisos que dicen casa en vez de piso ni los que llegan sin texto. La app muestra cuál fue el último aviso de un portal.",
+  "apk": "AlertasPisos-1.4.apk",
+  "sha256": "0f75261775a48ca45c9323da4aea65557a5e1b024f5796ee3b4f359d3a0e4840"
 }
