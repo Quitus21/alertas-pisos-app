@@ -1,7 +1,7 @@
 {
-  "codigo": 7,
-  "nombre": "1.6",
-  "novedades": "Botones para abrir en el navegador la búsqueda de Ponferrada en Idealista, Fotocasa, Habitaclia, Milanuncios, pisos.com, Wallapop, yaencontre e Indomio, sin instalar sus apps.",
-  "apk": "AlertasPisos-1.6.apk",
-  "sha256": "bdba98f636e2973efd204beb3081184ade24b2337fbd8dada505528c20586f41"
+  "codigo": 8,
+  "nombre": "1.7",
+  "novedades": "Los pisos recibidos tienen su propia pantalla, con fotos. Se cambia de pantalla con la barra de abajo.",
+  "apk": "AlertasPisos-1.7.apk",
+  "sha256": "c3604d217f33f1dfb2de65103b214773dbd4b88853ea701a90614eb181f3c99c"
 }
