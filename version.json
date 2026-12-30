@@ -1,7 +1,7 @@
 {
-  "codigo": 6,
-  "nombre": "1.5",
-  "novedades": "Además de Todopisos, ahora revisa sola Solvia, Coveria Bierzo e Inmobiliaria Plantío cada 30 minutos, sin instalar nada más.",
-  "apk": "AlertasPisos-1.5.apk",
-  "sha256": "5ac8080c5c6e31acb47e82f6f9c387b6efe22ece1fb9ddda549cfec47ada296a"
+  "codigo": 7,
+  "nombre": "1.6",
+  "novedades": "Botones para abrir en el navegador la búsqueda de Ponferrada en Idealista, Fotocasa, Habitaclia, Milanuncios, pisos.com, Wallapop, yaencontre e Indomio, sin instalar sus apps.",
+  "apk": "AlertasPisos-1.6.apk",
+  "sha256": "bdba98f636e2973efd204beb3081184ade24b2337fbd8dada505528c20586f41"
 }
